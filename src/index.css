@@ -1,0 +1,79 @@
+/* --- Reset & Base layout for Preschool Admin --- */
+:root {
+  font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color: #000;
+  background-color: #f5f6fa;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Links */
+a {
+  font-weight: 500;
+  color: #1677ff;
+  text-decoration: none;
+}
+a:hover {
+  color: #4096ff;
+}
+
+/* --- Remove Vite default flex (this caused layout shrink!) --- */
+body {
+  margin: 0;
+  padding: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background-color: #f5f6fa;
+  color: #000;
+  display: block; /* ✅ fix: bỏ flex gây bó cột */
+}
+
+/* --- Layout wrapper --- */
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+/* --- Ant Design layout styling --- */
+.ant-layout {
+  display: flex;
+  flex-direction: row;
+  height: 100%;
+  background: #f5f6fa;
+}
+
+.ant-layout-content {
+  flex: 1 !important;
+  background: #fff !important;
+  padding: 24px !important;
+  border-radius: 8px !important;
+  margin: 16px !important;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1) !important;
+  min-height: calc(100vh - 64px);
+  width: auto !important;
+  white-space: normal !important;
+  overflow: auto;
+}
+
+/* --- Text defaults --- */
+* {
+  word-break: break-word;
+  white-space: normal;
+}
+
+/* --- Optional: custom scrollbar for content area --- */
+.ant-layout-content::-webkit-scrollbar {
+  width: 8px;
+}
+.ant-layout-content::-webkit-scrollbar-thumb {
+  background: #bfbfbf;
+  border-radius: 8px;
+}
+.ant-layout-content::-webkit-scrollbar-thumb:hover {
+  background: #999;
+}
